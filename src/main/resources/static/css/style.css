@@ -1,0 +1,44 @@
+/* Custom styles for the application */
+
+.login-view {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.dashboard-card {
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 10px;
+    background: white;
+}
+
+.venue-available {
+    color: #10b981;
+    font-weight: bold;
+}
+
+.venue-occupied {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+.qr-code-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .mobile-hide {
+        display: none;
+    }
+
+    .mobile-full-width {
+        width: 100% !important;
+    }
+}
